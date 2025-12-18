@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Nastassia Chyzheuskaja | Social Media Manager</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: '#4B2E24',   // głęboki brąz
+            beige: '#F6F1EB',     // neutralne tło
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            serif: ['Playfair Display', 'serif'],
+          },
+        }
+      }
+    }
+  </script>
+</head>
+
+<body class="bg-beige text-primary font-sans antialiased">
+
+<!-- ================================================== -->
+<!-- NAVBAR -->
+<!-- ================================================== -->
+<nav class="sticky top-0 z-50 bg-beige/90 backdrop-blur border-b border-primary/10">
+  <div class="max-w-7xl mx-auto px-6 py-4 flex justify-between items-center">
+    <span class="font-serif text-xl font-semibold tracking-wide">
+      Nastassia Chyzheuskaja
+    </span>
+
+    <ul class="hidden md:flex gap-10 text-sm font-medium">
+      <li><a href="#about" class="hover:opacity-70">O mnie</a></li>
+      <li><a href="#experience" class="hover:opacity-70">Doświadczenie</a></li>
+      <li><a href="#collaboration" class="hover:opacity-70">Współpraca</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- ================================================== -->
+<!-- HERO -->
+<!-- ================================================== -->
+<header class="max-w-7xl mx-auto px-6 py-28 grid lg:grid-cols-2 gap-20 items-center">
+  
+  <div>
+    <h1 class="font-serif text-4xl md:text-6xl leading-tight mb-6">
+      Social Media Manager <br class="hidden md:block" />
+      <span class="italic">& Content Creator</span>
+    </h1>
+
+    <p class="text-lg text-primary/80 max-w-xl mb-12">
+      Specjalistka marketingu cyfrowego z doświadczeniem w tworzeniu treści
+      oraz kampanii dla marek z branży <strong>fashion, beauty i wellness</strong>.
+    </p>
+
+    <!-- ================= CTA ================= -->
+    <div class="flex flex-wrap gap-6">
+
+      <!-- ========= OPCJA A – Soft UI ========= -->
+      <a href="#collaboration"
+         class="inline-flex items-center justify-center px-8 py-4 rounded-full 
+                bg-primary text-beige shadow-lg shadow-primary/20 
+                hover:shadow-xl transition focus:outline-none focus:ring-2 focus:ring-primary">
+        Współpracuj ze mną
+      </a>
+
+      <a href="#experience"
+         class="inline-flex items-center justify-center px-8 py-4 rounded-full 
+                border border-primary/40 hover:bg-primary hover:text-beige 
+                transition focus:outline-none focus:ring-2 focus:ring-primary">
+        Zobacz doświadczenie
+      </a>
+
+      <!-- ========= OPCJA B – Brutalistyczna ========= -->
+      <!--
+      <a href="#collaboration"
+         class="px-8 py-4 border-4 border-primary font-semibold uppercase tracking-wide">
+        Kontakt
+      </a>
+
+      <a href="#experience"
+         class="px-8 py-4 border-4 border-primary/40 uppercase tracking-wide">
+        Portfolio
+      </a>
+      -->
+
+    </div>
+  </div>
+
+  <!-- Placeholder wizualny -->
+  <div class="aspect-square bg-primary/10 rounded-2xl"></div>
+</header>
+
+<!-- ================================================== -->
+<!-- FEATURES -->
+<!-- ================================================== -->
+<section id="about" class="max-w-7xl mx-auto px-6 py-24">
+  <div class="grid md:grid-cols-3 gap-14 text-center">
+
+    <div>
+      <div class="text-4xl mb-4">🎯</div>
+      <h3 class="font-serif text-xl mb-3">Praktyczne podejście</h3>
+      <p class="text-primary/70">
+        Realne projekty, mierzalne wyniki i pełne zaangażowanie.
+      </p>
+    </div>
+
+    <div>
+      <div class="text-4xl mb-4">✨</div>
+      <h3 class="font-serif text-xl mb-3">Prestiżowe marki</h3>
+      <p class="text-primary/70">
+        Doświadczenie z markami premium w branży fashion i beauty.
+      </p>
+    </div>
+
+    <div>
+      <div class="text-4xl mb-4">📈</div>
+      <h3 class="font-serif text-xl mb-3">Strategia & storytelling</h3>
+      <p class="text-primary/70">
+        Spójna komunikacja, estetyka i emocje, które sprzedają.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ================================================== -->
+<!-- EXPERIENCE -->
+<!-- ================================================== -->
+<section id="experience" class="bg-primary text-beige py-24">
+  <div class="max-w-7xl mx-auto px-6">
+    <h2 class="font-serif text-3xl mb-10">Doświadczenie</h2>
+
+    <p class="max-w-3xl text-beige/80 mb-8">
+      Realizacja projektów dla marek takich jak:
+      <strong>BeBio, Point, The Odder Side, Mojave, Dell’Acqua, Pied de Poule,
+      Root7, Outhorn, Pozerki</strong>.
+    </p>
+
+    <ul class="grid md:grid-cols-2 gap-4 text-sm">
+      <li>• Tworzenie treści do social mediów</li>
+      <li>• Scenariusze i koncepcje kreatywne</li>
+      <li>• Organizacja sesji foto & wideo</li>
+      <li>• Montaż materiałów foto i wideo</li>
+    </ul>
+  </div>
+</section>
+
+<!-- ================================================== -->
+<!-- TESTIMONIALS -->
+<!-- ================================================== -->
+<section class="max-w-7xl mx-auto px-6 py-24">
+  <h2 class="font-serif text-3xl mb-14">Opinie klientów</h2>
+
+  <div class="grid md:grid-cols-3 gap-10">
+
+    <blockquote class="p-8 bg-primary/5 rounded-xl">
+      <p class="mb-4">
+        „Świetne wyczucie estetyki i trendów. Treści na najwyższym poziomie.”
+      </p>
+      <footer class="text-sm text-primary/60">
+        Brand Manager, Beauty
+      </footer>
+    </blockquote>
+
+    <blockquote class="p-8 bg-primary/5 rounded-xl">
+      <p class="mb-4">
+        „Profesjonalna komunikacja i realne efekty kampanii.”
+      </p>
+      <footer class="text-sm text-primary/60">
+        Marketing Lead, Fashion
+      </footer>
+    </blockquote>
+
+    <blockquote class="p-8 bg-primary/5 rounded-xl">
+      <p class="mb-4">
+        „Pełne zaufanie i świetna organizacja pracy.”
+      </p>
+      <footer class="text-sm text-primary/60">
+        CEO, Wellness Brand
+      </footer>
+    </blockquote>
+
+  </div>
+</section>
+
+<!-- ================================================== -->
+<!-- FOOTER -->
+<!-- ================================================== -->
+<footer id="collaboration" class="bg-primary text-beige py-16 text-center">
+  <p class="mb-4 font-serif text-xl">
+    Zainteresowana współpracą?
+  </p>
+  <p class="text-sm opacity-80">
+    © 2025 Nastassia Chyzheuskaja
+  </p>
+</footer>
+
+</body>
+</html>
